@@ -1,0 +1,183 @@
+{
+  "locale": "en",
+  "home": {
+    "path": "/en/berrozpe-control/",
+    "privacyPath": "/en/berrozpe-control/privacy/",
+    "termsPath": "/en/berrozpe-control/terms/",
+    "seoTitle": "Berrozpe Control | Instal Berrozpe",
+    "seoDescription": "Instal Berrozpe's internal app for managing access, jobs, work hours and operational reports.",
+    "eyebrow": "Internal-use application",
+    "title": "Berrozpe Control",
+    "intro": "Berrozpe Control is a business application designed to centralise and facilitate the management of workers, working time and work performed by Instal Berrozpe, S.L.",
+    "reviewNotice": "",
+    "sections": [
+      {
+        "heading": "Jobs and assignments",
+        "body": "Users can view jobs and the assignments authorized for their account."
+      },
+      {
+        "heading": "Work hours and reports",
+        "body": "The app records work-hour activity and lets users submit reports for administrative review."
+      },
+      {
+        "heading": "Materials and photos",
+        "body": "Reports can include materials and private photos supporting the work record."
+      },
+      {
+        "heading": "Review and exports",
+        "body": "David reviews access requests, and authorised administrators review work reports. The app displays operational notices and prepares CSV and JSON exports; it is not connected to Sage 200 and does not issue invoices."
+      }
+    ],
+    "privacyLabel": "Privacy Policy",
+    "termsLabel": "Terms of Use",
+    "accessLabel": "Open Berrozpe Control"
+  },
+  "privacy": {
+    "slug": "privacy",
+    "path": "/en/berrozpe-control/privacy/",
+    "seoTitle": "Privacy Policy | Berrozpe Control",
+    "seoDescription": "Information about personal data processed when using Berrozpe Control.",
+    "title": "Berrozpe Control Privacy Policy",
+    "draftNotice": "",
+    "intro": "Berrozpe Control Privacy Policy, version 1.0.",
+    "sections": [
+      {
+        "heading": "Controller and contact",
+        "body": [
+          "Instal Berrozpe, S.L. is the controller of personal data processed through Berrozpe Control. Tax ID B55326813. Address: Carrer de l’Antiga, 68, baixos, 17300 Blanes (Girona), Spain. Website: https://instalberrozpe.com. Privacy contact: david@instalberrozpe.com. The company states that it has not appointed a Data Protection Officer."
+        ]
+      },
+      {
+        "heading": "Purpose of the application",
+        "body": [
+          "Berrozpe Control is a workforce and business management tool for authorised personnel of Instal Berrozpe, S.L. Purposes include recording working time; managing clock-ins, clock-outs and breaks; assigning and tracking jobs; preparing and approving reports; recording materials; documenting jobs and incidents with photographs; managing accounts and permissions; sending operational notices; and ensuring security, maintenance and traceability. Data will not be used for advertising or incompatible purposes."
+        ]
+      },
+      {
+        "heading": "Personal data processed",
+        "body": [
+          "The application may process names, email addresses and account identifiers; basic Google profile information; name, phone number and optional speciality submitted with access requests; customer contact details; assigned jobs; working-time and break records and correction history; reports, materials, notes, photographs and technical data needed for authentication, security and service operation. Photos and notes are limited to necessary professional documentation."
+        ]
+      },
+      {
+        "heading": "Legal bases",
+        "body": [
+          "Mandatory working-time records are based on the employer’s applicable legal obligations. Workforce and operational management is based, depending on each purpose, on the contractual relationship, legal obligations or the company’s duly assessed legitimate interests. Authentication, access administration and security are limited to what is necessary to operate the system and protect business information."
+        ]
+      },
+      {
+        "heading": "Sign-in through Google",
+        "body": [
+          "The application allows sign-in with Google and requests the openid, email and profile scopes. It does not request access to Gmail, Google Drive, contacts, calendars or other private content. Signing in does not grant business access: express administrator approval is required. Google data is used to identify and authenticate users and manage their accounts."
+        ]
+      },
+      {
+        "heading": "Retention",
+        "body": [
+          "Working-time records are retained for four years under Article 34.9 of the Spanish Workers’ Statute; original entries and corrections form part of the same history. Other data is retained for as long as needed for its operational, contractual or legal purpose and potential liabilities, then erased or blocked where applicable. Closing an account revokes access without deleting records that must be retained."
+        ]
+      },
+      {
+        "heading": "Technology providers",
+        "body": [
+          "The service uses Google for identification and authentication, Supabase for authentication, database and storage, and Vercel for hosting and application execution. The controller must ensure that applicable contractual and data protection safeguards cover these providers. International transfers must rely on a valid mechanism under applicable law."
+        ]
+      },
+      {
+        "heading": "Security and confidentiality",
+        "body": [
+          "Berrozpe Control uses authentication, access control, permission separation and traceability. Business information and private photographs are restricted to authorised users. Photographs may be JPEG, PNG or WebP, up to 5 MB per file. The administrator manages access grants, changes and revocations."
+        ]
+      },
+      {
+        "heading": "Data subject rights",
+        "body": [
+          "Data subjects may exercise, where applicable, the rights of access, rectification, erasure, restriction, objection and portability. Requests may be sent to david@instalberrozpe.com and are handled after a proportionate identity check and taking account of retention obligations. A complaint may also be lodged with the Spanish Data Protection Agency (www.aepd.es)."
+        ]
+      },
+      {
+        "heading": "Updates",
+        "body": [
+          "This policy may be updated when legal, technical or organisational changes affect the processing of personal data. The current version will be available through Berrozpe Control’s official channels."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "slug": "terms",
+    "path": "/en/berrozpe-control/terms/",
+    "seoTitle": "Terms of Use | Berrozpe Control",
+    "seoDescription": "Rules for professional internal use of Berrozpe Control.",
+    "title": "Berrozpe Control Terms of Use",
+    "draftNotice": "",
+    "intro": "Berrozpe Control Terms of Use, version 1.0.",
+    "sections": [
+      {
+        "heading": "Purpose",
+        "body": [
+          "Berrozpe Control is an internal professional-use application intended to facilitate the workforce and operational management of Instal Berrozpe, S.L."
+        ]
+      },
+      {
+        "heading": "Authorised users",
+        "body": [
+          "Access is restricted to personnel expressly authorised by the company. Any Google account may request access, but signing in through Google does not grant access to business data, jobs or features. David is the only person authorised to approve, change and revoke access permissions."
+        ]
+      },
+      {
+        "heading": "User responsibilities",
+        "body": [
+          "Users must use only their own account; accurately record clock-ins, clock-outs and breaks; keep operational information up to date; prepare truthful reports; correctly record materials; use photographs only for professional purposes; protect confidentiality; and report errors, incidents or unauthorised access."
+        ]
+      },
+      {
+        "heading": "Working-time records",
+        "body": [
+          "Records must reflect the time actually worked. Corrections will be handled through the company’s established procedure and are subject to the administrator’s authorisation. The original record and traceability of the change will be retained."
+        ]
+      },
+      {
+        "heading": "Jobs and reports",
+        "body": [
+          "Workers may view assigned jobs and record the information needed to carry them out. Approval of reports and job closure are the responsibility of authorised personnel."
+        ]
+      },
+      {
+        "heading": "Photographs and materials",
+        "body": [
+          "Photographs should be added only when a job requires technical evidence or an incident occurs, and must be limited to documenting the work. Users should avoid capturing identifiable people, personal documents or content unrelated to the professional task."
+        ]
+      },
+      {
+        "heading": "Account security",
+        "body": [
+          "Accounts are personal and non-transferable. Sharing credentials, accessing information without authorisation, manipulating records or using the application for purposes unrelated to professional activity is prohibited."
+        ]
+      },
+      {
+        "heading": "Access grants and revocations",
+        "body": [
+          "David is the only person authorised to approve access grants, changes and revocations; they take effect when applied. Revoking access does not automatically delete records subject to retention obligations."
+        ]
+      },
+      {
+        "heading": "Incidents and support",
+        "body": [
+          "Incidents must be reported to the administrator at david@instalberrozpe.com."
+        ]
+      },
+      {
+        "heading": "Scope of these terms",
+        "body": [
+          "These terms describe the internal rules for using the application. They do not change employment conditions, workers’ rights or obligations established by applicable legislation or collective agreements."
+        ]
+      },
+      {
+        "heading": "Data protection",
+        "body": [
+          "Personal data processing is governed by Berrozpe Control’s Privacy Policy and applicable law."
+        ]
+      }
+    ]
+  }
+}

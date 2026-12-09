@@ -1,0 +1,183 @@
+{
+  "locale": "ca",
+  "home": {
+    "path": "/ca/berrozpe-control/",
+    "privacyPath": "/ca/berrozpe-control/privacitat/",
+    "termsPath": "/ca/berrozpe-control/termes/",
+    "seoTitle": "Berrozpe Control | Instal Berrozpe",
+    "seoDescription": "Aplicació interna d'Instal Berrozpe per gestionar accessos, treballs, jornades i parts operatius.",
+    "eyebrow": "Aplicació d'ús intern",
+    "title": "Berrozpe Control",
+    "intro": "Berrozpe Control és una aplicació empresarial dissenyada per centralitzar i facilitar la gestió dels treballadors, les jornades laborals i els treballs realitzats per Instal Berrozpe, S.L.",
+    "reviewNotice": "",
+    "sections": [
+      {
+        "heading": "Treballs i assignacions",
+        "body": "Permet consultar treballs i les assignacions autoritzades per a cada compte."
+      },
+      {
+        "heading": "Jornada i parts",
+        "body": "Permet registrar activitat de jornada i enviar parts per a revisió administrativa."
+      },
+      {
+        "heading": "Materials i fotografies",
+        "body": "Els parts poden incloure materials i fotos privades de suport al treball."
+      },
+      {
+        "heading": "Revisió i exportació",
+        "body": "David revisa les sol·licituds d’accés i l’administració autoritzada revisa els parts. L’app mostra avisos operatius i prepara exportacions CSV i JSON; no es connecta amb Sage 200 ni emet factures."
+      }
+    ],
+    "privacyLabel": "Política de privacitat",
+    "termsLabel": "Condicions d’ús",
+    "accessLabel": "Accés a Berrozpe Control"
+  },
+  "privacy": {
+    "slug": "privacitat",
+    "path": "/ca/berrozpe-control/privacitat/",
+    "seoTitle": "Política de privacitat | Berrozpe Control",
+    "seoDescription": "Informació sobre les dades personals tractades en utilitzar Berrozpe Control.",
+    "title": "Política de privacitat de Berrozpe Control",
+    "draftNotice": "",
+    "intro": "Política de privacitat de Berrozpe Control, versió 1.0.",
+    "sections": [
+      {
+        "heading": "Responsable i contacte",
+        "body": [
+          "Instal Berrozpe, S.L. és l’entitat responsable del tractament de les dades personals gestionades mitjançant Berrozpe Control. NIF B55326813. Domicili: Carrer de l’Antiga, 68, baixos, 17300 Blanes (Girona). Web: https://instalberrozpe.com. Contacte de privacitat: david@instalberrozpe.com. L’empresa declara que no ha designat un delegat de protecció de dades."
+        ]
+      },
+      {
+        "heading": "Finalitat de l’aplicació",
+        "body": [
+          "Berrozpe Control és una eina de gestió empresarial i laboral per al personal autoritzat d’Instal Berrozpe, S.L. Les finalitats són registrar i controlar la jornada; gestionar entrades, sortides i pauses; assignar i seguir treballs; elaborar i aprovar parts; registrar materials; documentar fotogràficament treballs i incidències; administrar comptes i permisos; comunicar avisos operatius; i garantir la seguretat, el manteniment i la traçabilitat. Les dades no s’utilitzaran per a publicitat ni finalitats incompatibles."
+        ]
+      },
+      {
+        "heading": "Dades personals tractades",
+        "body": [
+          "L’aplicació pot tractar nom, cognoms, correu i identificadors del compte; informació bàsica del perfil de Google; nom, telèfon i especialitat opcional facilitats en sol·licituds d’accés; dades de contacte de clients; treballs assignats; registres de jornada i pauses i l’historial de correccions; parts, materials, notes, fotografies i dades tècniques necessàries per a l’autenticació, la seguretat i el funcionament. Les fotos i notes es limitaran a la documentació professional necessària."
+        ]
+      },
+      {
+        "heading": "Bases jurídiques",
+        "body": [
+          "El registre obligatori de jornada es basa en el compliment de les obligacions legals aplicables a l’ocupador. La gestió laboral i operativa es basa, segons cada finalitat, en la relació contractual, les obligacions legals o els interessos legítims de l’empresa degudament avaluats. L’autenticació, la gestió d’accessos i la seguretat es limiten al que és necessari per operar el sistema i protegir la informació empresarial."
+        ]
+      },
+      {
+        "heading": "Inici de sessió mitjançant Google",
+        "body": [
+          "L’aplicació permet identificar-se amb Google i sol·licita els permisos openid, email i profile. No demana accés a Gmail, Google Drive, contactes, calendaris ni altres continguts privats. Iniciar sessió no concedeix accés empresarial: cal l’aprovació expressa de l’administrador. Les dades de Google s’utilitzen per identificar, autenticar i gestionar el compte."
+        ]
+      },
+      {
+        "heading": "Conservació",
+        "body": [
+          "Els registres de jornada es conserven quatre anys, d’acord amb l’article 34.9 de l’Estatut dels Treballadors; l’original i les correccions formen part del mateix historial. La resta de dades es conserva mentre sigui necessària per a la finalitat operativa, contractual o legal i per atendre possibles responsabilitats; després se suprimeix o es bloqueja quan correspongui. La baixa revoca l’accés sense esborrar els registres que s’hagin de conservar."
+        ]
+      },
+      {
+        "heading": "Proveïdors tecnològics",
+        "body": [
+          "El servei utilitza Google per a la identificació i l’autenticació, Supabase per a l’autenticació, la base de dades i l’emmagatzematge, i Vercel per a l’allotjament i l’execució. El responsable ha de garantir que aquests proveïdors disposen de les garanties contractuals i de protecció de dades aplicables. Les transferències internacionals han de basar-se en un mecanisme vàlid segons la normativa."
+        ]
+      },
+      {
+        "heading": "Seguretat i confidencialitat",
+        "body": [
+          "Berrozpe Control incorpora autenticació, control d’accés, separació de permisos i traçabilitat. La informació empresarial i les fotografies privades es restringeixen als usuaris autoritzats. S’admeten fotografies JPEG, PNG o WebP, fins a 5 MB per fitxer. L’administrador gestiona les altes, les modificacions i les baixes."
+        ]
+      },
+      {
+        "heading": "Drets",
+        "body": [
+          "Les persones interessades poden exercir, quan correspongui, els drets d’accés, rectificació, supressió, limitació, oposició i portabilitat. Les sol·licituds s’envien a david@instalberrozpe.com i es tramiten després de verificar la identitat proporcionalment i considerar les obligacions de conservació. També es pot reclamar davant l’Agència Espanyola de Protecció de Dades (www.aepd.es)."
+        ]
+      },
+      {
+        "heading": "Actualitzacions",
+        "body": [
+          "La política es podrà actualitzar per canvis normatius, tècnics o organitzatius que afectin el tractament. La versió vigent estarà disponible als canals oficials de Berrozpe Control."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "slug": "termes",
+    "path": "/ca/berrozpe-control/termes/",
+    "seoTitle": "Condicions d’ús | Berrozpe Control",
+    "seoDescription": "Normes d’ús professional intern de Berrozpe Control.",
+    "title": "Condicions d’ús de Berrozpe Control",
+    "draftNotice": "",
+    "intro": "Condicions d’ús de Berrozpe Control, versió 1.0.",
+    "sections": [
+      {
+        "heading": "Objecte",
+        "body": [
+          "Berrozpe Control és una aplicació d’ús professional intern destinada a facilitar la gestió laboral i operativa d’Instal Berrozpe, S.L."
+        ]
+      },
+      {
+        "heading": "Usuaris autoritzats",
+        "body": [
+          "L’accés està reservat al personal expressament autoritzat per l’empresa. Qualsevol compte de Google pot sol·licitar accés, però identificar-se mitjançant Google no concedeix accés a dades, treballs ni funcionalitats empresarials. David és l’únic autoritzat per aprovar, modificar i revocar permisos."
+        ]
+      },
+      {
+        "heading": "Responsabilitats de l’usuari",
+        "body": [
+          "Els usuaris hauran d’utilitzar exclusivament el seu compte; registrar fidelment les entrades, sortides i pauses; mantenir actualitzada la informació operativa; elaborar parts verídics; registrar correctament els materials; utilitzar les fotografies només amb finalitat professional; protegir la confidencialitat, i comunicar errors, incidències o accessos no autoritzats."
+        ]
+      },
+      {
+        "heading": "Registre de jornada",
+        "body": [
+          "Els registres hauran de correspondre a la jornada efectivament realitzada. Les correccions es tramitaran mitjançant el procediment establert per l’empresa i estaran subjectes a l’autorització de l’administrador. Es conservarà el registre original i la traçabilitat de la modificació."
+        ]
+      },
+      {
+        "heading": "Treballs i parts",
+        "body": [
+          "Els treballadors podran consultar els treballs assignats i registrar la informació necessària per executar-los. L’aprovació dels parts i el tancament dels treballs correspondran al personal autoritzat."
+        ]
+      },
+      {
+        "heading": "Fotografies i materials",
+        "body": [
+          "Les fotografies només s’afegiran quan el treball requereixi evidència tècnica o hi hagi una incidència, i es limitaran a documentar la feina. S’evitarà captar persones identificables, documents personals o contingut aliè a l’activitat professional."
+        ]
+      },
+      {
+        "heading": "Seguretat dels comptes",
+        "body": [
+          "Els comptes són personals i intransferibles. Queda prohibit compartir credencials, accedir a informació sense autorització, manipular registres o utilitzar l’aplicació per a finalitats alienes a l’activitat professional."
+        ]
+      },
+      {
+        "heading": "Altes i baixes",
+        "body": [
+          "David és l’únic autoritzat per aprovar altes, canvis i baixes d’accés, que tenen efecte quan s’apliquen. La revocació de l’accés no implicarà l’eliminació automàtica dels registres subjectes a obligacions de conservació."
+        ]
+      },
+      {
+        "heading": "Incidències i suport",
+        "body": [
+          "Les incidències s’hauran de comunicar a l’administrador mitjançant david@instalberrozpe.com."
+        ]
+      },
+      {
+        "heading": "Abast d’aquestes condicions",
+        "body": [
+          "Aquestes condicions descriuen les normes internes d’utilització de l’aplicació. No modifiquen les condicions laborals, els drets dels treballadors ni les obligacions establertes per la legislació o els convenis aplicables."
+        ]
+      },
+      {
+        "heading": "Protecció de dades",
+        "body": [
+          "El tractament de dades personals es regirà per la política de privacitat de Berrozpe Control i la normativa aplicable."
+        ]
+      }
+    ]
+  }
+}

@@ -3,7 +3,7 @@
 ## A. Resumen del proyecto
 
 - Dominio: `instalberrozpe.com`
-- Hosting objetivo: Vercel Pro (proyecto independiente; migración en preparación)
+- Hosting operativo: Vercel Pro, proyecto independiente `instalberrozpe-web` con el dominio Production asociado.
 - Tipo de web: Astro estatico
 - Build de salida: `dist/`
 - Idiomas activos: `es`, `ca`, `en`, `de`
@@ -141,7 +141,7 @@ Regla operativa:
 - Politica de cookies / Cookies
 - Terminos y condiciones / AGB
 
-Todas las rutas definitivas estan reflejadas en `docs/02_SITEMAP.md`.
+Todas las rutas definitivas, incluidas las doce de Berrozpe Control, estan reflejadas en `docs/02_SITEMAP.md`.
 
 ## G. Sitemap final
 
@@ -150,10 +150,11 @@ Todas las rutas definitivas estan reflejadas en `docs/02_SITEMAP.md`.
 - Detalles de servicio: 12
 - Sobre nosotros: 4
 - Contacto: 4
-- Legales: 16
-- Total indexable esperado: 44 URLs localizadas
+- Legales del sitio corporativo: 16
+- Rutas de Berrozpe Control: 12
+- Total indexable esperado: 56 URLs localizadas
 - Ruta tecnica adicional: `/` con redireccion a `/es/`
-- Total generado en build actual: 45 paginas
+- Total generado en build: 57 paginas
 - Idiomas incluidos: `es`, `ca`, `en`, `de`
 - Estado legacy a `2026-07-13`:
   - `https://instalberrozpe.com/sitemap_index.xml` responde `404`
@@ -554,7 +555,7 @@ Reduced motion:
 ## N. Checklist antes de publicar
 
 - `npm run build`
-- Revisar 45 paginas generadas
+- Revisar 57 paginas generadas
 - Revisar `sitemap-index.xml`
 - Revisar `robots.txt`
 - Revisar `hreflang`
@@ -566,8 +567,8 @@ Reduced motion:
 - Revisar formulario/contacto
 - Revisar WhatsApp, mapa y bloque de resenas
 - Revisar legales con validacion externa
-- Confirmar SSL en SiteGround
-- Ejecutar backup previo en SiteGround
+- Confirmar SSL y alias Production en Vercel
+- Confirmar rollback al deployment Production anterior de Vercel
 - Alta y validacion en Search Console
 
 ## N.1 Estado pre-staging SiteGround

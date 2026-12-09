@@ -31,10 +31,22 @@
 
 ## Resultado esperado en build
 
+### Berrozpe Control
+
+| Tipo | es | ca | en | de |
+| --- | --- | --- | --- | --- |
+| Descripcion publica | `/es/berrozpe-control/` | `/ca/berrozpe-control/` | `/en/berrozpe-control/` | `/de/berrozpe-control/` |
+| Privacidad | `/es/berrozpe-control/privacidad/` | `/ca/berrozpe-control/privacitat/` | `/en/berrozpe-control/privacy/` | `/de/berrozpe-control/datenschutz/` |
+| Condiciones de uso | `/es/berrozpe-control/terminos/` | `/ca/berrozpe-control/termes/` | `/en/berrozpe-control/terms/` | `/de/berrozpe-control/nutzungsbedingungen/` |
+
 - 4 homes
-- 4 índices de servicios
-- 12 detalles de servicio
-- 4 páginas de sobre nosotros
-- 4 páginas de contacto
-- 16 páginas legales
-- 1 raíz técnica `/` con redirección a `/es/`
+- 4 service indexes
+- 12 service detail pages
+- 4 about pages
+- 4 contact pages
+- 16 corporate legal pages
+- 4 Berrozpe Control description pages
+- 4 Berrozpe Control privacy pages
+- 4 Berrozpe Control terms pages
+- 1 technical root `/` redirecting to `/es/`
+- 57 generated pages overall

@@ -1,0 +1,183 @@
+{
+  "locale": "de",
+  "home": {
+    "path": "/de/berrozpe-control/",
+    "privacyPath": "/de/berrozpe-control/datenschutz/",
+    "termsPath": "/de/berrozpe-control/nutzungsbedingungen/",
+    "seoTitle": "Berrozpe Control | Instal Berrozpe",
+    "seoDescription": "Interne Anwendung von Instal Berrozpe zur Verwaltung von Zugängen, Aufträgen, Arbeitszeiten und Berichten.",
+    "eyebrow": "Interne Anwendung",
+    "title": "Berrozpe Control",
+    "intro": "Berrozpe Control ist eine Unternehmensanwendung, die zur Zentralisierung und Erleichterung der Verwaltung der Beschäftigten, der Arbeitszeiten und der von Instal Berrozpe, S.L. ausgeführten Arbeiten entwickelt wurde.",
+    "reviewNotice": "",
+    "sections": [
+      {
+        "heading": "Aufträge und Zuweisungen",
+        "body": "Nutzer können Aufträge und die für ihr Konto freigegebenen Zuweisungen einsehen."
+      },
+      {
+        "heading": "Arbeitszeit und Berichte",
+        "body": "Die Anwendung erfasst Arbeitszeitaktivitäten und ermöglicht das Einreichen von Berichten zur administrativen Prüfung."
+      },
+      {
+        "heading": "Materialien und Fotos",
+        "body": "Berichte können Materialien und private Fotos als Arbeitsnachweis enthalten."
+      },
+      {
+        "heading": "Prüfung und Exporte",
+        "body": "David prüft Zugangsanträge; autorisierte Administratoren prüfen Arbeitsberichte. Die App zeigt betriebliche Hinweise an und erstellt CSV- und JSON-Exporte; sie ist nicht mit Sage 200 verbunden und stellt keine Rechnungen aus."
+      }
+    ],
+    "privacyLabel": "Datenschutzhinweise",
+    "termsLabel": "Nutzungsbedingungen",
+    "accessLabel": "Berrozpe Control öffnen"
+  },
+  "privacy": {
+    "slug": "datenschutz",
+    "path": "/de/berrozpe-control/datenschutz/",
+    "seoTitle": "Datenschutzerklärung | Berrozpe Control",
+    "seoDescription": "Informationen zur Verarbeitung personenbezogener Daten bei der Nutzung von Berrozpe Control.",
+    "title": "Datenschutzhinweise zu Berrozpe Control",
+    "draftNotice": "",
+    "intro": "Datenschutzerklärung von Berrozpe Control, Version 1.0.",
+    "sections": [
+      {
+        "heading": "Verantwortlicher und Kontakt",
+        "body": [
+          "Instal Berrozpe, S.L. ist Verantwortlicher für die über Berrozpe Control verarbeiteten personenbezogenen Daten. Steuer-ID B55326813. Anschrift: Carrer de l’Antiga, 68, baixos, 17300 Blanes (Girona), Spanien. Website: https://instalberrozpe.com. Datenschutzkontakt: david@instalberrozpe.com. Das Unternehmen erklärt, keinen Datenschutzbeauftragten bestellt zu haben."
+        ]
+      },
+      {
+        "heading": "Zweck der Anwendung",
+        "body": [
+          "Berrozpe Control ist ein Werkzeug zur Arbeits- und Betriebsverwaltung für autorisiertes Personal von Instal Berrozpe, S.L. Zwecke sind die Arbeitszeiterfassung; Verwaltung von Arbeitsbeginn, Arbeitsende und Pausen; Zuweisung und Nachverfolgung von Aufträgen; Erstellung und Genehmigung von Berichten; Erfassung von Materialien; fotografische Dokumentation von Arbeiten und Vorfällen; Verwaltung von Konten und Berechtigungen; betriebliche Hinweise; sowie Sicherheit, Wartung und Nachvollziehbarkeit. Daten werden nicht für Werbung oder unvereinbare Zwecke verwendet."
+        ]
+      },
+      {
+        "heading": "Verarbeitete personenbezogene Daten",
+        "body": [
+          "Die Anwendung kann Namen, E-Mail-Adressen und Konto-Kennungen verarbeiten; grundlegende Google-Profilangaben; Name, Telefonnummer und optionale Fachrichtung aus Zugriffsanträgen; Kontaktdaten von Kunden; zugewiesene Aufträge; Arbeitszeit- und Pausenaufzeichnungen samt Korrekturverlauf; Berichte, Materialien, Notizen, Fotos sowie technische Daten für Authentifizierung, Sicherheit und Betrieb. Fotos und Notizen beschränken sich auf notwendige berufliche Dokumentation."
+        ]
+      },
+      {
+        "heading": "Rechtsgrundlagen",
+        "body": [
+          "Die verpflichtende Arbeitszeiterfassung beruht auf den für den Arbeitgeber geltenden gesetzlichen Pflichten. Die Arbeits- und Betriebsverwaltung beruht je nach Zweck auf dem Vertragsverhältnis, gesetzlichen Pflichten oder ordnungsgemäß geprüften berechtigten Interessen des Unternehmens. Authentifizierung, Zugriffsverwaltung und Sicherheit beschränken sich auf das für den Systembetrieb und den Schutz von Unternehmensinformationen Erforderliche."
+        ]
+      },
+      {
+        "heading": "Anmeldung über Google",
+        "body": [
+          "Die Anwendung ermöglicht die Anmeldung mit Google und fordert die Scopes openid, email und profile an. Sie fordert keinen Zugriff auf Gmail, Google Drive, Kontakte, Kalender oder sonstige private Inhalte. Die Anmeldung gewährt keinen Unternehmenszugang: Dafür ist die ausdrückliche Genehmigung eines Administrators erforderlich. Google-Daten dienen der Identifizierung, Authentifizierung und Kontoverwaltung."
+        ]
+      },
+      {
+        "heading": "Aufbewahrung",
+        "body": [
+          "Arbeitszeitaufzeichnungen werden gemäß Artikel 34.9 des spanischen Arbeitnehmerstatuts vier Jahre aufbewahrt; Originale und Korrekturen gehören zum selben Verlauf. Andere Daten werden so lange aufbewahrt, wie es für ihren betrieblichen, vertraglichen oder gesetzlichen Zweck und mögliche Haftungsansprüche erforderlich ist, danach soweit einschlägig gelöscht oder gesperrt. Bei Kontoschließung wird der Zugriff widerrufen, ohne aufbewahrungspflichtige Aufzeichnungen zu löschen."
+        ]
+      },
+      {
+        "heading": "Technologieanbieter",
+        "body": [
+          "Der Dienst nutzt Google zur Identifizierung und Authentifizierung, Supabase für Authentifizierung, Datenbank und Speicherung sowie Vercel für Hosting und Ausführung der Anwendung. Der Verantwortliche muss sicherstellen, dass die anwendbaren vertraglichen Datenschutzgarantien diese Anbieter erfassen. Internationale Übermittlungen müssen auf einem nach geltendem Recht gültigen Mechanismus beruhen."
+        ]
+      },
+      {
+        "heading": "Sicherheit und Vertraulichkeit",
+        "body": [
+          "Berrozpe Control verwendet Authentifizierung, Zugriffskontrolle, Berechtigungstrennung und Nachvollziehbarkeit. Unternehmensinformationen und private Fotos sind auf autorisierte Benutzer beschränkt. Fotos dürfen JPEG, PNG oder WebP sein und höchstens 5 MB je Datei umfassen. Der Administrator verwaltet Erteilung, Änderung und Entzug von Zugriffsrechten."
+        ]
+      },
+      {
+        "heading": "Rechte betroffener Personen",
+        "body": [
+          "Betroffene Personen können soweit anwendbar Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Datenübertragbarkeit verlangen. Anfragen können an david@instalberrozpe.com gesendet werden und werden nach angemessener Identitätsprüfung sowie unter Berücksichtigung von Aufbewahrungspflichten bearbeitet. Beschwerden sind auch bei der Spanischen Datenschutzbehörde (www.aepd.es) möglich."
+        ]
+      },
+      {
+        "heading": "Aktualisierungen",
+        "body": [
+          "Diese Datenschutzerklärung kann bei rechtlichen, technischen oder organisatorischen Änderungen der Verarbeitung aktualisiert werden. Die aktuelle Fassung wird über die offiziellen Kanäle von Berrozpe Control bereitgestellt."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "slug": "nutzungsbedingungen",
+    "path": "/de/berrozpe-control/nutzungsbedingungen/",
+    "seoTitle": "Nutzungsbedingungen | Berrozpe Control",
+    "seoDescription": "Regeln für die berufliche interne Nutzung von Berrozpe Control.",
+    "title": "Nutzungsbedingungen für Berrozpe Control",
+    "draftNotice": "",
+    "intro": "Nutzungsbedingungen von Berrozpe Control, Version 1.0.",
+    "sections": [
+      {
+        "heading": "Gegenstand",
+        "body": [
+          "Berrozpe Control ist eine Anwendung zur internen beruflichen Nutzung, die die arbeitsbezogene und betriebliche Verwaltung von Instal Berrozpe, S.L. erleichtern soll."
+        ]
+      },
+      {
+        "heading": "Zugelassene Benutzer",
+        "body": [
+          "Der Zugang ist ausdrücklich von der Gesellschaft autorisiertem Personal vorbehalten. Jedes Google-Konto kann Zugang beantragen, doch die Anmeldung über Google gewährt keinen Zugriff auf Unternehmensdaten, Aufträge oder Funktionen. Nur David darf Zugriffsrechte genehmigen, ändern und widerrufen."
+        ]
+      },
+      {
+        "heading": "Pflichten der Benutzer",
+        "body": [
+          "Benutzer müssen ausschließlich ihr eigenes Konto verwenden; Arbeitsbeginn, Arbeitsende und Pausen korrekt erfassen; betriebliche Informationen aktuell halten; wahrheitsgemäße Arbeitsberichte erstellen; verwendete Materialien korrekt erfassen; Fotos ausschließlich für berufliche Zwecke verwenden; die Vertraulichkeit schützen; und Fehler, Vorfälle oder unbefugte Zugriffe melden."
+        ]
+      },
+      {
+        "heading": "Arbeitszeiterfassung",
+        "body": [
+          "Die Aufzeichnungen müssen der tatsächlich geleisteten Arbeitszeit entsprechen. Korrekturen werden nach dem vom Unternehmen festgelegten Verfahren bearbeitet und bedürfen der Genehmigung des Administrators. Die ursprüngliche Aufzeichnung und die Nachvollziehbarkeit der Änderung werden aufbewahrt."
+        ]
+      },
+      {
+        "heading": "Aufträge und Arbeitsberichte",
+        "body": [
+          "Beschäftigte können die ihnen zugewiesenen Aufträge einsehen und die für deren Ausführung erforderlichen Informationen erfassen. Die Genehmigung von Arbeitsberichten und der Abschluss von Aufträgen obliegen autorisiertem Personal."
+        ]
+      },
+      {
+        "heading": "Fotos und Materialien",
+        "body": [
+          "Fotos sind nur hinzuzufügen, wenn ein Auftrag technische Nachweise erfordert oder ein Vorfall eintritt, und müssen auf die Dokumentation der Arbeit beschränkt bleiben. Erkennbare Personen, persönliche Dokumente und arbeitsfremde Inhalte sind zu vermeiden."
+        ]
+      },
+      {
+        "heading": "Kontosicherheit",
+        "body": [
+          "Konten sind persönlich und nicht übertragbar. Es ist untersagt, Zugangsdaten weiterzugeben, ohne Berechtigung auf Informationen zuzugreifen, Aufzeichnungen zu manipulieren oder die Anwendung für berufsfremde Zwecke zu verwenden."
+        ]
+      },
+      {
+        "heading": "Erteilung und Entziehung von Zugriffsrechten",
+        "body": [
+          "Nur David darf Zugriffsrechte genehmigen, ändern und widerrufen; die Änderungen gelten ab ihrer Anwendung. Der Widerruf des Zugangs führt nicht automatisch zur Löschung von Aufzeichnungen, für die Aufbewahrungspflichten gelten."
+        ]
+      },
+      {
+        "heading": "Vorfälle und Support",
+        "body": [
+          "Vorfälle sind dem Administrator unter david@instalberrozpe.com zu melden."
+        ]
+      },
+      {
+        "heading": "Geltungsbereich dieser Bedingungen",
+        "body": [
+          "Diese Bedingungen beschreiben die internen Regeln für die Nutzung der Anwendung. Sie ändern weder die Arbeitsbedingungen noch die Rechte der Beschäftigten oder die durch geltendes Recht oder anwendbare Tarifverträge festgelegten Pflichten."
+        ]
+      },
+      {
+        "heading": "Datenschutz",
+        "body": [
+          "Die Verarbeitung personenbezogener Daten richtet sich nach der Datenschutzerklärung von Berrozpe Control und dem anwendbaren Recht."
+        ]
+      }
+    ]
+  }
+}
